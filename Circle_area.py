@@ -1,8 +1,6 @@
 # Circle_area.py
+print("25331A05P0 || Area of Circle")
 import math
-
-print("===== CIRCLE SIZE EXPLORER =====")
-
 r = float(input("Enter the radius of the circle: "))
 area = math.pi * r ** 2
 print("Radius:", r)
@@ -14,5 +12,3 @@ elif area < 200:
     print("A medium-sized circle!")
 else:
     print("That's a big circle!")
-
-print("\nCircle calculation completed!")
